@@ -1,0 +1,467 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    direction: ltr;
+    margin:0 ;
+    padding: 0;
+    background-color: #000000;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+header{
+    background-color: rgb(9, 9, 9);
+    box-shadow:0 3px 10px rgba(173, 170, 170, 0.814);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    z-index: 1000;
+     position: sticky;
+     top: 0;
+     padding: 18px 30px;
+     display: flex;
+color: #ffffff;
+     align-items: center;
+     justify-content: space-between;
+}
+
+.header a{
+    text-decoration: none;
+    font-weight: 800;
+     color: #172b3a;
+    color: rgb(255, 255, 255);
+}
+.samp{
+    color: #ee0a0a;
+}
+.n{
+    display: flex;
+    gap: 45px; /* مسافة متساوية ومريحة بين كل قسم والتاني */
+
+}
+nav a{
+    border: 1px solid #A83232;
+    border-radius: 50px;
+   padding: 0px 5px;
+   background-color: #1f0606;
+  transition: 0.3s;
+
+}
+nav a:hover{
+    background: #252525;
+    color: #ff0000;
+}
+
+
+.❀{
+    direction:rtl;
+    font-size: xx-large;
+}
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;       /* يسمح للكروت بالالتفاف والنزول لسطر جديد لو المساحة خلصت */
+    gap: 20px;             /* مسافة مريحة ومتساوية بين الكروت وبعضها طولاً وعرضاً */
+    justify-content: center; /* لتوسيط الكروت في المنتصف بشكل جميل */
+}
+.product-card {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    position: relative;
+    text-align: center;
+    transition: transform 0.3s ease;
+    padding: 8px;
+    background-color:#FFFFFF ;
+    margin: 8px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+.product-card{
+    box-shadow: 0 0 25px rgba(255, 9, 9, 0.6)
+}
+.product-card {
+    /* بنضيف transition عشان الحركة والتوهج يظهروا بشكل ناعم مش مفاجئ */
+    transition: all 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    color: #d60202;
+    
+    /* رفع الكارت سنة بسيطة لفوق مع التوهج بيدي إحساس 3D عالي */
+    transform: translateY(-5px); 
+    
+    /* كود الإضاءة والتوهج الأحمر حوالين الكارت */
+    box-shadow: 0 0 20px rgba(238, 10, 10, 0.6), 
+                0 0 40px rgba(238, 10, 10, 0.4);
+}
+div{
+    color: rgb(134, 115, 12);
+    
+    
+}
+.img{
+height: 300px;
+width: 100%;
+ object-fit: contain;
+ border-radius: 15px;
+ position: relative; /* عشان نتحكم في مكان العناصر جواه براحتنا */
+    overflow: hidden;   /* عشان أي صورة تكبر جواه متطلعش برة حدود الكارد وتخرب التصميم */
+}
+
+.product-card:hover{
+  transform: translateY(-5px); /* رفع الكارد قليلاً عند الـ Hover */
+}
+
+
+/*هنعمل ان الكارت الصورتين يطلعو فوق بعض*/
+.img img {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+     position: absolute;  
+    object-fit :contain; /* لقص الصورة وتثبيتها داخل المربع بدون تمطيط */
+    transition: opacity 0.4s ease;
+}
+.img1-1,.img2-1,.img3-1,.img4-1,.img5-1,.img6-1,.img7-1,.img8-1,.img9-1,.img10-1,.img11-1,.img12-1,.img13-1{
+    opacity: 1;
+    z-index: 1;
+}
+.img1-2,.img2-2,.img3-2,.img4-2,.img5-2,.img6-2,.img7-2,.img8-2,.img9-2,.img10-2,.img11-2,.img12-2,.img13-2{
+    opacity: 0;
+    z-index: 2;
+}
+.img1-3,.img2-3,.img3-3,.img4-3,.img5-3,.img6-3,.img7-3,.img8-3,.img9-3,.img10-3,.img11-3,.img12-3,.img13-3{
+    opacity: 0;
+    z-index: 3;
+}
+
+.img1-4,.img2-4,.img3-4,.img4-4,.img5-4,.img6-4,.img7-4,.img8-4,.img9-4,.img10-4,.img11-4,.img12-4,.img13-4{
+    opacity: 0;
+    z-index: 4;
+}
+/* تأثير الـ Hover لكل كارت عشان يلف على الأربع صور بالتتابع */
+.product-card:hover .img1-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img1-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img1-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img1-4 { animation: showImage4 5s infinite; }
+
+/* تكرار نفس الطريقة لباقي الكروت (من 2 لحد 13) */
+.product-card:hover .img2-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img2-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img2-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img2-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img3-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img3-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img3-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img3-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img4-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img4-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img4-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img4-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img5-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img5-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img5-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img5-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img6-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img6-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img6-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img6-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img7-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img7-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img7-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img7-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img8-1 { animation: showImage1 5s infinite; }
+.product-card:hover .img8-2 { animation: showImage2 5s infinite; }
+.product-card:hover .img8-3 { animation: showImage3 5s infinite; }
+.product-card:hover .img8-4 { animation: showImage4 5s infinite; }
+
+.product-card:hover .img9-1 { animation: showImage1 4s infinite; }
+.product-card:hover .img9-2 { animation: showImage2 4s infinite; }
+.product-card:hover .img9-3 { animation: showImage3 4s infinite; }
+.product-card:hover .img9-4 { animation: showImage4 4s infinite; }
+
+.product-card:hover .img10-1 { animation: showImage1 4s infinite; }
+.product-card:hover .img10-2 { animation: showImage2 4s infinite; }
+.product-card:hover .img10-3 { animation: showImage3 4s infinite; }
+.product-card:hover .img10-4 { animation: showImage4 4s infinite; }
+
+.product-card:hover .img11-1 { animation: showImage1 4s infinite; }
+.product-card:hover .img11-2 { animation: showImage2 4s infinite; }
+.product-card:hover .img11-3 { animation: showImage3 4s infinite; }
+.product-card:hover .img11-4 { animation: showImage4 4s infinite; }
+
+.product-card:hover .img12-1 { animation: showImage1 4s infinite; }
+.product-card:hover .img12-2 { animation: showImage2 4s infinite; }
+.product-card:hover .img12-3 { animation: showImage3 4s infinite; }
+.product-card:hover .img12-4 { animation: showImage4 4s infinite; }
+
+.product-card:hover .img13-1 { animation: showImage1 4s infinite; }
+.product-card:hover .img13-2 { animation: showImage2 4s infinite; }
+.product-card:hover .img13-3 { animation: showImage3 4s infinite; }
+.product-card:hover .img13-4 { animation: showImage4 4s infinite; }
+
+
+/* تعريف أوقات ظهور وإخفاء كل صورة ورا بعضها بالترتيب */
+@keyframes showImage1 {
+    0%, 25%, 100% { opacity: 1; }
+    26%, 99% { opacity: 0; }
+}
+
+@keyframes showImage2 {
+    0%, 25% { opacity: 0; }
+    26%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+@keyframes showImage3 {
+    0%, 50% { opacity: 0; }
+    51%, 75% { opacity: 1; }
+    76%, 100% { opacity: 0; }
+}
+
+@keyframes showImage4 {
+    0%, 75% { opacity: 0; }
+    76%, 100% { opacity: 1; }
+}
+
+
+/* تنسيق قسم النصوص داخل الكارت */
+.product-card div:last-child {
+    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* مسافة صغيرة ومنسقة بين العنوان والسعر والزرار */
+}
+
+/* تنسيق عناوين المنتجات داخل الكارت */
+.product-card h3 {
+    font-size: 16px;
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+}
+
+/* تنسيق السعر */
+.product-card p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+    color: #760202;
+}
+
+/* تنسيق زر الإضافة للسلة */
+.product-card button {
+    padding: 8px 12px;
+    background-color: rgb(152, 26, 26);
+    color: #f7f0f0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.product-card button:hover {
+    background-color: rgb(59, 59, 59);
+}
+.product-card div:last-child {
+  flex: 1;             /* الـ div ياخد باقي ارتفاع الكارت */
+  padding: 10px 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-card button {
+  margin-top: auto;    /* الزر ينزل لآخر الـ div */
+}
+
+h2{
+    font-size:xx-large;
+    height: 5px 200px;
+    justify-content:center;
+      margin-left: 600px;
+      color: black;
+}
+
+
+
+.add{
+    cursor: pointer;
+}
+h3{
+    color: #be9696;
+}
+
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 55px;
+    height: 55px;
+    background-color: #0ba945;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 3px 10px rgba(71, 246, 153, 0.2);
+    transition: 0.3s;
+}
+.whatsapp-float {
+    box-shadow: 0 0 5px #25D366,
+                0 0 3px #25D366,
+                0 0 5px #25D366;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+
+.whatsapp-float {
+    animation: whatsappPulse 2.5s infinite;
+}
+
+@keyframes whatsappPulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* ===== MOBILE (<= 768px) ===== */
+@media (max-width: 768px) {
+
+  /* --- الهيدر: نفس شكل الصفحة الرئيسية (سطر واحد) --- */
+  header {
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+  .header > img[src=""] { display: none; }
+  .logo { flex: 0 0 auto; font-size: 1rem; line-height: 1; }
+  .add  { flex: 0 0 auto; font-size: 0.85rem; line-height: 1; white-space: nowrap; }
+  .cart-word { display: none; }
+
+  .n {
+    flex: 1 1 0;
+    min-width: 0;
+    direction: rtl;
+    gap: 4px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16px);
+            mask-image: linear-gradient(to right, transparent 0, #000 16px);
+  }
+  .n::-webkit-scrollbar { display: none; }
+  nav a {
+    flex: 0 0 auto;
+    padding: 3px 8px;
+    font-size: 0.72rem;
+    line-height: 1.4;
+  }
+
+  /* --- كروت المنتجات: كارتين في كل سطر --- */
+  .products-grid {
+    gap: 10px;
+    padding: 16px 10px 10px;
+  }
+  .product-card {
+    width: calc(50% - 5px);  /* نص العرض ناقص نص الـ gap */
+    margin: 0;               /* كان فيه margin 8px و margin-top 25px */
+    padding: 6px;
+    box-sizing: border-box;
+  }
+  .product-card .img { height: 150px; }
+
+  .product-card div:last-child { padding: 8px 2px 4px; gap: 6px; }
+  .product-card i { font-size: 11px; line-height: 1.4; }
+
+  /* الوصف الطويل: نقصّه على 4 سطور عشان الكروت متطولش */
+  .product-card h3 {
+    font-size: 12px;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .product-card p { font-size: 16px; }
+  .product-card button { padding: 8px 4px; font-size: 0.8rem; }
+
+  /* --- صورة الفوتر (كانت واخدة نفس كلاس .img بارتفاع 300px) --- */
+  footer { width: 100%; }
+  footer .img { height: auto; }
+
+  /* --- زرار الواتساب العايم --- */
+  .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+    bottom: 15px;
+    left: 15px;
+  }
+
+  /* --- للصفحات التانية اللي بتستخدم نفس الملف --- */
+  h2 {
+    margin-left: 0;
+    text-align: center;
+    font-size: x-large;
+  }
+}
+
+/* ===== على الفون مفيش hover، فنخلي الصور تتبدل لوحدها ===== */
+@media (hover: none) {
+  .product-card .img img[class$="-1"] { animation: showImage1 6s infinite; }
+  .product-card .img img[class$="-2"] { animation: showImage2 6s infinite; }
+  .product-card .img img[class$="-3"] { animation: showImage3 6s infinite; }
+  .product-card .img img[class$="-4"] { animation: showImage4 6s infinite; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

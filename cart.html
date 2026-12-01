@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <h1>shopping cart🛍️</h1>  
+  <div id="cart-container"></div>
+
+  <div id="order-summary-box" style="background:#fff; padding:12px; border-radius:8px; margin-top:12px; border:1px solid #ddd;">
+    <p>إجمالي المنتجات: <strong class="cart-subtotal">0</strong> EGP</p>
+    <p>تكلفة الشحن: <strong id="shipping-cost">0 EGP</strong></p>
+    <p style="font-size:18px;">الإجمالي النهائي: <strong id="final-total">0 EGP</strong></p>
+  </div>
+
+  <button id="complete-btn">complete order</button>
+
+  <div id="address-box" style="display:none;">
+    <h2>Delivery Address</h2>
+    <textarea id="address" placeholder="اكتب عنوانك بتفصيل"></textarea>
+    <input id="phone" placeholder="اكتب رقم التلفون للتواصل" required>
+    <button id="confirm-order">confirm order</button>
+  </div>
+
+  <script src="cart.js"></script>
+</body>
+</html>

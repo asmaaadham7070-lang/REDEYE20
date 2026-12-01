@@ -1,0 +1,329 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    direction: ltr;
+    margin:0 ;
+    padding: 0;
+    background-color: #000000;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+header{
+    background-color: rgb(9, 9, 9);
+    box-shadow:0 3px 10px rgba(173, 170, 170, 0.814);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    z-index: 1000;
+     position: sticky;
+     top: 0;
+     padding: 18px 30px;
+     display: flex;
+color: #ffffff;
+     align-items: center;
+     justify-content: space-between;
+}
+
+.header a{
+    text-decoration: none;
+    font-weight: 800;
+     color: #172b3a;
+    color: rgb(255, 255, 255);
+}
+.samp{
+    color: #ee0a0a;
+}
+.n{
+    display: flex;
+    gap: 45px; /* مسافة متساوية ومريحة بين كل قسم والتاني */
+
+}
+nav a{
+    border: 1px solid #A83232;
+    border-radius: 50px;
+   padding: 0px 5px;
+   background-color: #1f0606;
+  transition: 0.3s;
+
+}
+nav a:hover{
+    background: #252525;
+    color: #ff0000;
+}
+
+
+.❀{
+    direction:rtl;
+    font-size: xx-large;
+}
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;       /* يسمح للكروت بالالتفاف والنزول لسطر جديد لو المساحة خلصت */
+    gap: 20px;             /* مسافة مريحة ومتساوية بين الكروت وبعضها طولاً وعرضاً */
+    justify-content: center; /* لتوسيط الكروت في المنتصف بشكل جميل */
+}
+.product-card {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    position: relative;
+    text-align: center;
+    transition: transform 0.3s ease;
+    padding: 8px;
+    background-color:#FFFFFF ;
+    margin: 8px;
+    border-radius: 15px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+.product-card{
+    box-shadow: 0 0 25px rgba(255, 9, 9, 0.6)
+}
+.product-card {
+    /* بنضيف transition عشان الحركة والتوهج يظهروا بشكل ناعم مش مفاجئ */
+    transition: all 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    color: #d60202;
+    
+    /* رفع الكارت سنة بسيطة لفوق مع التوهج بيدي إحساس 3D عالي */
+    transform: translateY(-5px); 
+    
+    /* كود الإضاءة والتوهج الأحمر حوالين الكارت */
+    box-shadow: 0 0 20px rgba(238, 10, 10, 0.6), 
+                0 0 40px rgba(238, 10, 10, 0.4);
+}
+div{
+    color: rgb(134, 115, 12);
+    
+    
+}
+.img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.img,
+.img img {
+    object-fit: cover; /* الصورة تملا الإطار من غير ما تتشوه */
+}
+
+
+.product-card:hover{
+  transform: translateY(-5px); /* رفع الكارد قليلاً عند الـ Hover */
+}
+
+
+
+/* تنسيق قسم النصوص داخل الكارت */
+.product-card div:last-child {
+    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* مسافة صغيرة ومنسقة بين العنوان والسعر والزرار */
+}
+
+/* تنسيق عناوين المنتجات داخل الكارت */
+.product-card h3 {
+    font-size: 16px;
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+}
+
+/* تنسيق السعر */
+.product-card p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+    color: #760202;
+}
+
+/* تنسيق زر الإضافة للسلة */
+.product-card button {
+    padding: 8px 12px;
+    background-color: rgb(152, 26, 26);
+    color: #f7f0f0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+   margin-top: auto;
+}
+.product-card div:last-child {
+  flex: 1;             /* الـ div ياخد باقي ارتفاع الكارت */
+  padding: 10px 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-card button {
+  margin-top: auto;    /* الزر ينزل لآخر الـ div */
+}
+
+.product-card button:hover {
+    background-color: rgb(59, 59, 59);
+}
+
+h2{
+    font-size:xx-large;
+    height: 5px 200px;
+    justify-content:center;
+      margin-left: 600px;
+      color: black;
+}
+
+
+
+.add{
+    cursor: pointer;
+}
+h3{
+    color: #be9696;
+}
+
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 55px;
+    height: 55px;
+    background-color: #0ba945;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 3px 10px rgba(71, 246, 153, 0.2);
+    transition: 0.3s;
+}
+.whatsapp-float {
+    box-shadow: 0 0 5px #25D366,
+                0 0 3px #25D366,
+                0 0 5px #25D366;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+
+.whatsapp-float {
+    animation: whatsappPulse 2.5s infinite;
+}
+
+@keyframes whatsappPulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* ===== MOBILE (<= 768px) ===== */
+@media (max-width: 768px) {
+
+  /* --- الهيدر: نفس شكل باقي الصفحات (سطر واحد) --- */
+  header {
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+  .header > img[src=""] { display: none; }
+  .logo { flex: 0 0 auto; font-size: 1rem; line-height: 1; }
+  .add  { flex: 0 0 auto; font-size: 0.85rem; line-height: 1; white-space: nowrap; }
+  .cart-word { display: none; }
+
+  .n {
+    flex: 1 1 0;
+    min-width: 0;
+    direction: rtl;
+    gap: 4px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16px);
+            mask-image: linear-gradient(to right, transparent 0, #000 16px);
+  }
+  .n::-webkit-scrollbar { display: none; }
+  nav a {
+    flex: 0 0 auto;
+    padding: 3px 8px;
+    font-size: 0.72rem;
+    line-height: 1.4;
+  }
+
+  /* --- كروت المنتجات: كارتين في كل سطر --- */
+  .products-grid {
+    gap: 10px;
+    padding: 16px 10px 10px;
+  }
+  /* الصفحة دي فيها products-grid جوه products-grid (div ناقص قفل)،
+     فنمنع الـ padding من إنه يتكرر ويضيّق الكروت */
+  .products-grid .products-grid {
+    padding: 0;
+    width: 100%;
+  }
+
+  .product-card {
+    width: calc(50% - 5px);
+    margin: 0;               /* كان فيه margin 8px و margin-top 25px */
+    padding: 6px;
+    box-sizing: border-box;
+  }
+  .product-card .img { height: 150px; }
+
+  .product-card div:last-child { padding: 8px 2px 4px; gap: 6px; }
+
+  /* الوصف الطويل: نقصّه على 4 سطور عشان الكروت متطولش */
+  .product-card h3 {
+    font-size: 12px;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .product-card p { font-size: 16px; }
+  .product-card button { padding: 8px 4px; font-size: 0.8rem; }
+
+  /* --- صورة الفوتر --- */
+  footer { width: 100%; }
+  footer img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* --- زرار الواتساب العايم --- */
+  .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+    bottom: 15px;
+    left: 15px;
+  }
+
+  h2 {
+    margin-left: 0;
+    text-align: center;
+    font-size: x-large;
+  }
+}

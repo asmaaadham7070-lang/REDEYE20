@@ -1,0 +1,701 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    direction: ltr;
+    margin:0 ;
+    padding: 0;
+    color: #f7f0f0;
+    background-color: #000000;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+header{
+    background-color: rgb(9, 9, 9);
+    box-shadow:0 3px 15px rgba(243, 29, 29, 0.814);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    z-index: 1000;
+     position: sticky;
+     top: 0;
+     padding: 18px 30px;
+     display: flex;
+color: #ffffff;
+     align-items: center;
+     justify-content: space-between;
+}
+
+.header a{
+    text-decoration: none;
+    font-weight: 800;
+    color: rgb(255, 255, 255);
+}
+.samp{
+    color: #ee0a0a;
+}
+.n{
+    display: flex;
+    gap: 45px; /* مسافة متساوية ومريحة بين كل قسم والتاني */
+}
+.ph{
+     width: 100%;
+    height: 500px;;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+.s{
+   align-items: center;  
+   display: flex;
+   justify-content: center;
+}
+.❀{
+    direction:rtl;
+    font-size: xx-large;
+}
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;       /* يسمح للكروت بالالتفاف والنزول لسطر جديد لو المساحة خلصت */
+    gap: 20px;             /* مسافة مريحة ومتساوية بين الكروت وبعضها طولاً وعرضاً */
+    justify-content: center; /* لتوسيط الكروت في المنتصف بشكل جميل */
+}
+.product-card {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    position: relative;
+    text-align: center;
+    transition: transform 0.3s ease;
+    padding: 2px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+div{
+    color: rgb(223, 61, 12);
+    margin: 2px;
+    
+}
+nav a{
+    border: 1px solid #A83232;
+    border-radius: 50px;
+   padding: 0px 5px;
+   background-color: #1f0606;
+  transition: 0.3s;
+
+}
+nav a:hover{
+    background: #252525;
+    color: #ff0000;
+}
+
+.img{
+height: 350px;
+width: 100%;
+ object-fit: contain;
+ box-shadow: 0 7px 10px rgba(0,0,0,0.08);
+ border-radius: 20px;
+ position: relative; /* عشان نتحكم في مكان العناصر جواه براحتنا */
+    overflow: hidden;   /* عشان أي صورة تكبر جواه متطلعش برة حدود الكارد وتخرب التصميم */
+}
+
+.product-card:hover{
+  transform: translateY(-5px); /* رفع الكارد قليلاً عند الـ Hover */
+}
+
+
+/*هنعمل ان الكارت الصورتين يطلعو فوق بعض*/
+.img img {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+     position: absolute;  
+    object-fit :contain; /* لقص الصورة وتثبيتها داخل المربع بدون تمطيط */
+    transition: opacity 0.4s ease;
+}
+.img1-1,.img2-1,.img3-1,.img4-1,.img5-1,.img6-1,.img7-1,.img8-1,.img9-1,.img10-1,.img11-1,.img12-1,.img13-1{
+    opacity: 1;
+    z-index: 1;
+}
+.img1-2,.img2-2,.img3-2,.img4-2,.img5-2,.img6-2,.img7-2,.img8-2,.img9-2,.img10-2,.img11-2,.img12-2,.img13-2{
+    opacity: 0;
+    z-index: 2;
+}
+
+
+
+
+/* تنسيق قسم النصوص داخل الكارت */
+.product-card div:last-child {
+    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* مسافة صغيرة ومنسقة بين العنوان والسعر والزرار */
+}
+
+/* تنسيق عناوين المنتجات داخل الكارت */
+.product-card h3 {
+    font-size: 16px;
+    margin: 0;
+    color: rgb(134, 115, 12);
+    font-weight: 600;
+}
+
+/* تنسيق السعر */
+.product-card p {
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+    color: #333;
+}
+
+/* تنسيق زر الإضافة للسلة */
+.product-card button {
+    padding: 8px 12px;
+    background-color: rgb(215, 210, 191);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.product-card button:hover {
+    background-color: rgb(195, 190, 171);
+}
+
+h2{
+    font-size:xx-large;
+    height: 5px 200px;
+    justify-content:center;
+      margin-left: 600px;
+      color: black;
+}
+h2:hover{
+    color: #aba13d;
+    cursor:help;
+}
+
+
+
+.add{
+    cursor: pointer;
+}
+.img{
+    width: 100%;
+    height: 150px;
+}
+
+.soo {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    font-size: 1.7em;
+}
+
+.soo a {
+    color: rgb(255, 255, 255);
+    transition: transform 0.4s ease;
+}
+
+.soo a:hover {
+    transform: scale(1.2);
+}
+
+.tech-slider {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 450px;
+  margin: 40px auto;
+  overflow: hidden; /* يمتنع عن إظهار الصور الخارجية */
+  border-radius: 12px;
+  border: 1px solid #8b0000;
+  box-shadow: 0 10px 30px rgba(139, 0, 0, 0.4);
+  background-color: #0a0a0a;
+}
+
+/* جعل الشريط يحوي كافة الصور بجانب بعضها */
+.slides-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); /* انزلاق سلس واحترافي */
+}
+
+/* كل شريحة تأخذ العرض الكامل للملف */
+.slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* شريط النص الإعلاني */
+.slide-caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  color: #fff;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* أزرار التنقل */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(139, 0, 0, 0.6);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  border-radius: 4px;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.slider-btn:hover {
+  background: #ff2a2a;
+}
+
+.prev { right: 15px; }
+.next { left: 15px; }
+
+/* Container الكروت النصية */
+.text-feature-badges {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+  direction: rtl; /* اتجاه الكتابة عربي */
+}
+
+/* الكارت النصي الفردي */
+.feature-card {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+  background: rgba(69, 64, 64, 0.9); /* أسود داكن شفاف */
+  border: 1px solid rgba(139, 0, 0, 0.2); /* إطار أحمر خفيف جداً */
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  transition: all 0.4s ease;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(61, 60, 60, 0.6);
+}
+
+/* تأثير وقوف الماوس (Hover) */
+.feature-card:hover {
+  transform: translateY(-8px);
+  border-color: #ff1a1a;
+  box-shadow: 0 20px 45px rgba(255, 26, 26, 0.2);
+}
+
+/* تصميم دائرية الأيقونة */
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(139, 0, 0, 0.1);
+  border: 1px solid rgba(255, 26, 26, 0.6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff1a1a;
+  font-size: 1.6rem;
+  box-shadow: 0 0 15px rgba(255, 26, 26, 0.3);
+}
+
+/* تنسيق النصوص */
+.feature-content h3 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  letter-spacing: 1px;
+}
+
+.feature-content p {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* خط التوهج السفلي الخفي (يظهر عند الـ Hover) */
+.card-glow-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.feature-card:hover .card-glow-line {
+  transform: scaleX(1);
+}
+/* تصميم الـ Footer الرئيسي */
+.site-footer {
+  background-color: #2d2a2a;
+  color: #cccccc;
+  border-top: 1px solid rgba(139, 0, 0, 0.3);
+  padding: 50px 20px 20px 20px;
+  direction: rtl;
+  font-family: 'Cairo', sans-serif;
+     border-radius: 35px;
+}
+.site-footer:hover{
+    color: #8b0000;
+}
+
+/* حاوية الأعمدة */
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* تنسيق الأعمدة */
+.footer-col h4 {
+  color: #ffffff;
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+/* خط صغير تحت عنوان العمود */
+.footer-col h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 35px;
+  height: 2px;
+  background-color: #ff1a1a;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+
+.footer-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #999999;
+}
+
+/* الروابط داخل الفوتر */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #aaaaaa;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #ff1a1a;
+  padding-right: 10px;
+}
+
+/* زر الواتساب في الفوتر */
+.footer-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #25d366;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-top: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-whatsapp-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+/* شريط الحقوق بالأسفل */
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 0.85rem;
+  color: #777777;
+}
+
+.footer-bottom span {
+  color: #ff1a1a;
+  font-weight: bold;
+}
+
+
+
+/* ===== DEVELOPER SIGNATURE ===== */
+.developer-credit h3 {
+  color: #fff;
+  text-shadow:
+    0 0 3px #ff1a1a,
+    0 0 10px #c20e0e,
+    0 0 15px #c20e0e;
+  transition: all 0.3s ease;
+}
+
+.developer-credit h3 {
+  font-family: 'Great Vibes',Inter ;
+  font-size: 48px;
+  font-weight: 400;
+
+}
+.developer-credit {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 15px;
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.developer-label {
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.developer-credit h3 {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+
+.developer-credit p {
+  color: #999;
+  font-size: 1px;
+  letter-spacing: 3px;
+  margin: 0 0 24px;
+}
+
+.developer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 24px;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+}
+
+.developer-link i {
+  color: #ff1a1a;
+  transition: transform 0.3s ease;
+}
+
+.developer-link:hover {
+  background: #8b0000;
+  border-color: #8b0000;
+  transform: translateY(-3px);
+}
+
+.developer-link:hover i {
+  color: #fff;
+  transform: translate(3px, -3px);
+}
+
+
+/* إصلاح عام: اسم المطور كان font-size:1px فمكانش بيظهر */
+.developer-credit p {
+  font-size: 12px;
+}
+/* ===== MOBILE (<= 768px) ===== */
+@media (max-width: 768px) {
+
+  /* --- الهيدر: اللوجو والكارت فوق، والمنيو تحتهم بسكرول أفقي --- */
+  /* الهيدر كله في سطر واحد: لوجو | الأقسام | سلة */
+  header {
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+  .header > img[src=""] { display: none; }
+  .logo { flex: 0 0 auto; font-size: 1rem; line-height: 1; }
+  .add  { flex: 0 0 auto; font-size: 0.85rem; line-height: 1; white-space: nowrap; }
+  .cart-word { display: none; }   /* نخفي كلمة cart ونسيب الأيقونة والعدد */
+
+  .n {
+    flex: 1 1 0;
+    min-width: 0;             /* ضروري عشان السكرول يشتغل جوه flex */
+    direction: rtl;           /* الرئيسية تبدأ من اليمين */
+    gap: 4px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    /* تلاشي خفيف على الطرف الشمال يوضح إن فيه أقسام تانية */
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16px);
+            mask-image: linear-gradient(to right, transparent 0, #000 16px);
+  }
+  .n::-webkit-scrollbar { display: none; }
+  nav a {
+    flex: 0 0 auto;
+    padding: 3px 8px;
+    font-size: 0.72rem;
+    line-height: 1.4;
+  }
+
+  /* --- البانر والعنوان --- */
+  .ph { height: 220px; }
+  .s {
+    font-size: clamp(1.1rem, 4.8vw, 1.6rem);
+    line-height: 1.5;
+    text-align: center;
+    padding: 0 14px;
+  }
+
+  /* --- السلايدر --- */
+  .tech-slider {
+    width: calc(100% - 24px);
+    height: 240px;
+    margin: 20px auto;
+  }
+  .slide-caption {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+  .slider-btn {
+    padding: 8px 12px;
+    font-size: 1rem;
+  }
+  .prev { right: 8px; }
+  .next { left: 8px; }
+
+  /* --- كروت الضمان: سلايد بالسحب (swipe) --- */
+  .text-feature-badges {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 12px;
+    margin: 24px auto;
+    padding: 4px 12px 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 12px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .text-feature-badges::-webkit-scrollbar { display: none; }
+
+  .feature-card {
+    flex: 0 0 78%;           /* الكارت التاني يبان جنب الأول فيفهم إنه يتسحب */
+    min-width: 0;
+    scroll-snap-align: start;
+    padding: 18px 14px;
+    gap: 10px;
+  }
+  .feature-icon {
+    width: 46px;
+    height: 46px;
+    font-size: 1.2rem;
+  }
+  .feature-content h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .feature-content p  { font-size: 0.85rem; line-height: 1.5; }
+
+  /* --- الفوتر --- */
+  .site-footer { padding: 35px 16px 16px; }
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .footer-whatsapp-btn {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* --- للصفحات التانية (هنراجعها لما نوصلها) --- */
+  h2 {
+    margin-left: 0;
+    text-align: center;
+    font-size: x-large;
+  }
+  .products-grid { gap: 12px; }
+  .product-card  { width: calc(50% - 8px); }
+}
+
+/* شاشات صغيرة جداً */
+@media (max-width: 380px) {
+  .tech-slider { height: 200px; }
+  .logo { font-size: 1.05rem; }
+  .product-card { width: 100%; max-width: 350px; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
